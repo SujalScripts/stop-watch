@@ -1,4 +1,13 @@
-
+body{
+    box-sizing: border-box;
+    flex-direction: column;
+    font-size: 3em;
+    text-align: center;
+    align-items: center;
+    height: 100vh;
+    vertical-align: 100vh;
+    font-weight:bold;
+}
 #startBtn{
     background-color: lightgreen;
     padding: 10px;
